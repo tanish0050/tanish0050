@@ -110,7 +110,7 @@ class Shreya:
 <div align="center">
 
 ```console
-shreya@github:~$ echo "Thanks for visiting! ⭐ a repo if you like it."
+tanish@github:~$ echo "Thanks for visiting! ⭐ a repo if you like it."
 ```
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" />
