@@ -8,7 +8,7 @@
 <br/>
 
 <a href="mailto:tanishkumar1723@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/tanishkumar1723@gmail.com?tab=repositories"><img src="https://img.shields.io/badge/Projects-238636?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/tanish0050?tab=repositories"><img src="https://img.shields.io/badge/Projects-238636?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <br/>
 
