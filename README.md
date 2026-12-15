@@ -1,167 +1,118 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Tanish%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%2B%20ML%20Developer%20%E2%80%A2%20Building%20things%20that%20matter&descAlignY=60&descSize=18&animation=fadeIn" />
 
-# Hi 👋, I'm Tanish Kumar
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer;Backend+Developer;Open+Source+Contributor;B.Tech+CSE+(AI%26ML);Open+to+Internships+2027" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+Tanish+Kumar;Machine+Learning+%E2%80%A2+AI+for+Good;Turning+real+problems+into+smart+tools;%22Give+up+the+good+to+go+for+the+great%22" alt="Typing SVG" /></a>
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=tanish0050&label=Profile%20Views&color=0e75b6&style=flat"/>
-<img src="https://img.shields.io/github/followers/tanish0050?label=Followers&style=social"/>
-<img src="https://img.shields.io/github/stars/tanish0050?style=social"/>
-</p>
+<br/>
+
+<a href="mailto:tanishkumar1723@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/tanishkumar1723@gmail.com?tab=repositories"><img src="https://img.shields.io/badge/Projects-238636?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=shreyasahani26&label=profile%20views&color=58a6ff&style=flat-square" />
+<img src="https://img.shields.io/github/followers/shreyasahani26?label=followers&style=flat-square&color=8957e5" />
+<img src="https://img.shields.io/badge/status-open%20to%20internships-2ea043?style=flat-square" />
 
 </div>
 
 ---
 
-# 💻 Terminal
+## `~/ whoami`
 
-```bash
-> whoami
+```console
+tanish@github:~$ cat about.txt
+```
 
-Name      : Tanish Kumar
-Role      : AI/ML Engineer
-College   : SRM University
-Branch    : CSE (AI & ML)
-CGPA      : 7.7
-Location  : Delhi NCR, India
-Status    : Open to Internship
+Hi, I'm **Tanish Kumar** 👋 — I build AI systems that fix real, everyday problems, from cutting food waste in college mess halls to predicting floods before they hit, and I ship the web apps that put them in people's hands.
+
+```python
+class Shreya:
+    def __init__(self):
+        self.role      = "AI / ML Developer"
+        self.focus     = ["Machine Learning", "Data Science", "Web Dev"]
+        self.building  = ["MessMind AI", "FloodGuard AI"]
+        self.learning  = ["Deep Learning", "LLMs", "System Design"]
+        self.motto     = "Don't be afraid to give up the good to go for the great!"
+
+    def say_hi(self):
+        print("Thanks for dropping by — let's build something great together 🚀")
 ```
 
 ---
 
-# 🚀 About Me
+## `~/ toolbox`
 
-- 🤖 AI/ML Enthusiast
-- 💻 Backend Developer
-- 🌐 Learning Full Stack Development
-- 🧠 Solving DSA Problems in C++
-- 🚀 Building Real World AI Projects
-- 📚 Currently exploring LLMs & Generative AI
+<div align="center">
 
----
+**Languages & ML**
+<br/>
+<img src="https://skillicons.dev/icons?i=py,js,html,css,sklearn,tensorflow,pytorch&perline=7" />
 
-# ⚡ Tech Stack
+**Frameworks & Data**
+<br/>
+<img src="https://skillicons.dev/icons?i=flask,fastapi,mysql,mongodb&perline=7" />
 
-<p align="center">
+**Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel,postman&perline=7" />
 
-<img src="https://skillicons.dev/icons?i=python"/>
-
-<img src="https://skillicons.dev/icons?i=cpp"/>
-
-<img src="https://skillicons.dev/icons?i=java"/>
-
-<img src="https://skillicons.dev/icons?i=js"/>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-<img src="https://skillicons.dev/icons?i=react"/>
-
-<img src="https://skillicons.dev/icons?i=nodejs"/>
-
-<img src="https://skillicons.dev/icons?i=express"/>
-
-<img src="https://skillicons.dev/icons?i=flask"/>
-
-<img src="https://skillicons.dev/icons?i=tensorflow"/>
-
-<img src="https://skillicons.dev/icons?i=pytorch"/>
-
-<img src="https://skillicons.dev/icons?i=opencv"/>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-<img src="https://skillicons.dev/icons?i=mongodb"/>
-
-<img src="https://skillicons.dev/icons?i=docker"/>
-
-<img src="https://skillicons.dev/icons?i=git"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-<img src="https://skillicons.dev/icons?i=linux"/>
-
-<img src="https://skillicons.dev/icons?i=aws"/>
-
-</p>
+</div>
 
 ---
 
-# 🚀 Featured Projects
+## `~/ featured projects`
 
-### ❤️ Heart Disease Prediction
-AI powered Heart Disease Prediction using Machine Learning.
+<div align="center">
 
----
+<a href="https://github.com/shreyasahani26/messmind-ai"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shreyasahani26&repo=messmind-ai&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/shreyasahani26/FloodGuard-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shreyasahani26&repo=FloodGuard-AI&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/shreyasahani26/industrial-knowledge-brain"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shreyasahani26&repo=industrial-knowledge-brain&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/shreyasahani26/ats-resume-checker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shreyasahani26&repo=ats-resume-checker&theme=tokyonight&hide_border=true" /></a>
 
-### 🚗 Road Damage Detection
-YOLO based real time road damage detection.
+</div>
 
-
----
-
-### 🤖 CareerPilot AI
-Resume Analyzer + Interview Coach + Career Predictor.
-
----
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tanish0050&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanish0050&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
+| Project | What it does | Stack |
+|---|---|---|
+| 🍽️ [**MessMind AI**](https://github.com/shreyasahani26/messmind-ai) | Predicts and reduces food waste in college mess halls | Python · ML |
+| 🌊 [**FloodGuard AI**](https://github.com/shreyasahani26/FloodGuard-AI) | AI-based flood risk prediction and early warning | Python · ML |
+| 🏭 [**Industrial Knowledge Brain**](https://github.com/shreyasahani26/industrial-knowledge-brain) | AI knowledge assistant for industrial data | Python · AI |
+| 📄 [**ATS Resume Checker**](https://github.com/shreyasahani26/ats-resume-checker) | Scores a resume the way an applicant tracking system would | Python · NLP |
+| 📊 [**Student Productivity Dashboard**](https://github.com/shreyasahani26/student-productivity-dashboard) | Tasks, timers and goals for students in one place | HTML · CSS · JS |
 
 ---
 
+## `~/ skill radar`
 
+<div align="center">
 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shreyasahani26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasahani26&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 
+<br/>
 
+<img src="https://streak-stats.demolab.com?user=shreyasahani26&theme=tokyonight&hide_border=true" />
 
-# 🐍 Contribution Snake
+<br/><br/>
 
-<p align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shreyasahani26&theme=tokyo-night&hide_border=true&area=true" />
 
-<img src="https://raw.githubusercontent.com/tanish0050/tanish0050/output/github-contribution-grid-snake-dark.svg"/>
+<br/>
 
-</p>
+<img src="https://github-profile-trophy.vercel.app/?username=shreyasahani26&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
 
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/tanish-kumar-3153a72b7/?locale=en_US">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:tanishkumar8929@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://github.com/tanish0050">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
-
----
-
-# 💡 Quote
-
-> **"Code. Learn. Build. Repeat."**
+</div>
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile ⭐
+```console
+shreya@github:~$ echo "Thanks for visiting! ⭐ a repo if you like it."
+```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,100:00bfff&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" />
 
 </div>
